@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and operating system files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+log.txt
+/udemy-python/exercicios/LOG_FILE
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Jupyter
+.ipynb_checkpoints/
