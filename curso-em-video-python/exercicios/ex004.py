@@ -1,0 +1,8 @@
+algo = input('Digite algo: ')
+print(f'O tipo promitivo de {algo} é', type(algo))
+print(f'So tem espaços? ', algo.isspace())
+print(f'E maiuscula? ', algo.isupper())
+print(f'E alfanúmerico? ', algo.isalnum())
+print(f'E alfabetico? ', algo.isalpha())
+print(f'E um numero? ', algo.isnumeric())
+print(f'E decimal? ', algo.isdecimal())
