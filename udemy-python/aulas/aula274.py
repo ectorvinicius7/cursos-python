@@ -25,7 +25,7 @@ class MyList(Sequence):
         return self._data[index]
 
     def __setitem__(self, index, value):
-        self._data[index] =
+        self._data[index] = value
 
     def __iter__(self):
         return self
