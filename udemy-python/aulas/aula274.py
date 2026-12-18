@@ -52,4 +52,4 @@ if __name__ == '__main__':
     print('---')
     for item in lista:
         print(item)
-    
+    print('---')
